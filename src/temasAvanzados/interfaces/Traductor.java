@@ -1,5 +1,4 @@
 package temasAvanzados.interfaces;
-
 import jdk.swing.interop.SwingInterOpUtils;
 
 public interface Traductor {
@@ -12,7 +11,6 @@ public interface Traductor {
         System.out.println("Iniciando Traductor");
     }
 }
-
 
 class Ingles implements Traductor{
 
